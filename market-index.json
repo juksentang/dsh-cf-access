@@ -39,11 +39,11 @@
       "versions": [
         {
           "version": "0.0.1",
-          "publishTimestamp": 1796161449,
+          "publishTimestamp": 1796161778,
           "source": {
             "type": "git",
             "url": "https://github.com/juksentang/dsh-cf-access.git",
-            "commit": "32316829cc5e03169bb4976d8ede67c8f3aecf54"
+            "commit": "fdc8434a17b45206adb20fa4e6e50852f745420d"
           },
           "engines": {}
         }
