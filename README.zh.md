@@ -142,7 +142,15 @@ DSH 原生的下载按钮是先在内存中生成 `Blob`，**等待异步操作�
 
 ## 配置参数参考
 
-配置面板会将创建的所有资源信息写入 `$DSH_HOME/cf-access/state.json`；配置文件中的插件条目则包含以下默认参数：  \vert{} 字段 \vert{} 默认值 \vert{} 含义 \vert{} \vert{} --- \vert{} --- \vert{} --- \vert{} \vert{} `remoteMaxBytes` \vert{} `100000000` \vert{} 公网域名允许上传（以及使用“下载到设备”下载）的最大文件字节数（默认 100 MB）。设为 `0` 可禁用插件侧的限制。直接通过 `127.0.0.1` 访问永远不受此限制。 \vert{} \vert{} `sessionCookieMinutes` \vert{} `0` \vert{} 重写公网域名下 DSH 会话 Cookie 的 `Max-Age`/`Expires`，例如设为 `30` 表示浏览器会话半小时过期。`0` 表示沿用 DSH 默认有效期。这仅限制浏览器端的 Cookie 副本——签名载荷本身仍按 DSH 的设定过期。 \vert{} \vert{} `accessSession` \vert{} `24h` \vert{} Cloudflare Access 应用的会话时长（支持 `30m`、`12h`、`7d` 等）。调小该值可以更频繁地要求验证通行密钥；`30m` 是 Cloudflare 允许的最短时长。 \vert{} \vert{} `localPort` \vert{} `3090` \vert{} 本插件本地代理监听的回环端口；隧道和 VPC 服务都会指向这个端口。 \vert{} \vert{} `binary` \vert{} `cloudflared` \vert{} 程序路径，优先查找 `$DSH_HOME/bin/cloudflared`，其次查找系统 `PATH`。 |
+配置面板会将创建的所有资源信息写入 `$DSH_HOME/cf-access/state.json`；配置文件中的插件条目则包含以下默认参数：
+
+| 字段 | 默认值 | 含义 |
+| --- | --- | --- |
+| `remoteMaxBytes` | `100000000` | 公网域名允许上传（以及使用“下载到设备”下载）的最大文件字节数（默认 100 MB）。设为 `0` 可禁用插件侧的限制。直接通过 `127.0.0.1` 访问永远不受此限制。 |
+| `sessionCookieMinutes` | `0` | 重写公网域名下 DSH 会话 Cookie 的 `Max-Age`/`Expires`，例如设为 `30` 表示浏览器会话半小时过期。`0` 表示沿用 DSH 默认有效期。这仅限制浏览器端的 Cookie 副本——签名载荷本身仍按 DSH 的设定过期。 |
+| `accessSession` | `24h` | Cloudflare Access 应用的会话时长（支持 `30m`、`12h`、`7d` 等）。调小该值可以更频繁地要求验证通行密钥；`30m` 是 Cloudflare 允许的最短时长。 |
+| `localPort` | `3090` | 本插件本地代理监听的回环端口；隧道和 VPC 服务都会指向这个端口。 |
+| `binary` | `cloudflared` | 程序路径，优先查找 `$DSH_HOME/bin/cloudflared`，其次查找系统 `PATH`。 |
 | `protocol` | `http2` | `cloudflared` 优先使用的传输协议。 |
 | `mode` / `publicUrl` / `hostname` / `tokenFile` | — | 手动覆盖参数；正常情况下配置面板会自动通过状态文件提供这些值。 |
 
