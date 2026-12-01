@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Cloudflare 隧道远程访问",
+    "description": "用受监管的 Cloudflare Tunnel 把 Web GUI 开放给手机或 iPad：隧道状态、一次性登录链接与触控润色。",
+    "detail": "docs/DETAIL.md"
+  },
+  "section": {
+    "title": "远程访问",
+    "subtitle": "通过 Cloudflare Tunnel 在手机或 iPad 上打开这个界面。"
+  },
+  "state": {
+    "stopped": "已停止",
+    "starting": "正在连接",
+    "running": "已连接",
+    "error": "出错"
+  },
+  "action": {
+    "start": "启动",
+    "stop": "停止",
+    "restart": "重启",
+    "copy": "复制",
+    "copied": "已复制"
+  },
+  "field": {
+    "publicUrl": "公网地址",
+    "loginUrl": "手机登录链接",
+    "log": "运行日志",
+    "logEmpty": "暂无输出"
+  },
+  "hint": {
+    "noUrl": "启动隧道后会显示公网地址。",
+    "login": "在 iPhone 或 iPad 的 Safari 里打开一次；它会把本次进程令牌换成 30 天有效的登录 Cookie，之后直接打开页面即可，也可以“添加到主屏幕”。",
+    "access": "快速模式每次启动都会换一个随机域名。命名隧道可固定域名，并可在前面加 Cloudflare Access（Passkey）作为第二道门。"
+  },
+  "error": {
+    "status": "无法读取 Host 状态：{message}"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Cloudflare tunnel remote access",
+    "description": "Serve this Web GUI to a phone or tablet through a supervised Cloudflare Tunnel: tunnel status, a one-time login link, and touch-friendly polish.",
+    "detail": "docs/DETAIL.md"
+  },
+  "section": {
+    "title": "Remote access",
+    "subtitle": "Open this GUI on a phone or tablet through a Cloudflare Tunnel."
+  },
+  "state": {
+    "stopped": "Stopped",
+    "starting": "Connecting",
+    "running": "Connected",
+    "error": "Failed"
+  },
+  "action": {
+    "start": "Start",
+    "stop": "Stop",
+    "restart": "Restart",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "field": {
+    "publicUrl": "Public address",
+    "loginUrl": "Phone login link",
+    "log": "Tunnel log",
+    "logEmpty": "No output yet"
+  },
+  "hint": {
+    "noUrl": "Start the tunnel to see its public address.",
+    "login": "Open this link once in Safari on the iPhone or iPad. It exchanges this process token for a 30-day session cookie, so later visits load straight through; add the page to the home screen afterwards.",
+    "access": "Quick mode allocates a new host on every start. A named tunnel keeps a fixed host and can sit behind Cloudflare Access with a passkey as a second gate."
+  },
+  "error": {
+    "status": "Cannot read the Host status: {message}"
+  }
+}

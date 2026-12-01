@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DSH CF access",
+    "zh": "DSH 远程访问"
+  },
+  "description": {
+    "en": "Bundles maintained alongside dsh-cf-access.",
+    "zh": "与 dsh-cf-access 一起维护的插件索引。"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-cf-access",
+      "title": {
+        "en": "Cloudflare tunnel remote access",
+        "zh": "Cloudflare 隧道远程访问"
+      },
+      "description": {
+        "en": "Reach the Web GUI from a phone or tablet through a Cloudflare Tunnel, with optional Access passkeys and a one-time login link.",
+        "zh": "通过 Cloudflare Tunnel 在手机或 iPad 上访问 Web GUI，可选 Access Passkey 与一次性登录链接。"
+      },
+      "author": "juksentang",
+      "metadata": {
+        "keywords": [
+          "cloudflare",
+          "tunnel",
+          "passkeys",
+          "remote-access",
+          "workers-vpc"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.0.1",
+          "publishTimestamp": 1796161449,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/juksentang/dsh-cf-access.git",
+            "commit": "32316829cc5e03169bb4976d8ede67c8f3aecf54"
+          },
+          "engines": {}
+        }
+      ],
+      "homepage": "https://github.com/juksentang/dsh-cf-access",
+      "repository": {
+        "url": "https://github.com/juksentang/dsh-cf-access"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Cloudflare Tunnel remote access. Everything deployment-specific — the named
+# tunnel, the Worker hostname, the Access application — is created by the setup
+# panel and kept in $DSH_HOME/cf-access/state.json, so this row only carries
+# host defaults.
+#
+# `cloudflared` resolves from $DSH_HOME/bin/cloudflared first, then PATH.
+- insert:
+    - id: cf-access
+      name: 'dsh-cf-access'
+      config:
+        protocol: http2
+        localPort: 3090
+        binary: cloudflared
+        autoStart: true
+        accessSession: '24h'
