@@ -1,6 +1,6 @@
 {
   "name": "dsh-cf-access",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Cloudflare Tunnel remote access for the DeepSeek Harness Web GUI: self-service tunnel setup, Workers VPC, optional Access passkeys, and a one-time phone login link.",
   "type": "module",
   "license": "MIT",
